@@ -1,0 +1,120 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About - Gopal</title>
+  <link rel="stylesheet" href="styles.css">
+ <style>
+
+  html, body {
+    height: 100%;
+    margin: 0;
+  }
+  body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+  nav, #about {
+    flex-grow: 1;
+  }
+  footer {
+    text-align: center;
+    padding: 15px;
+    background: #f8f9fa;
+    color: #555;
+    font-size: 14px;
+    border-top: 1px solid #ddd;
+    flex-shrink: 0;
+  }
+
+
+    .logo-text {
+      font-family: 'Impact', sans-serif;
+      font-size: 2rem;
+      font-weight: bold;
+      color: red;
+      letter-spacing: 2px;
+    }
+  </style>
+</head>
+<body>
+  <nav>
+  <div class="logo-text">GOPAL</div>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+<div id="about">
+  <div class="container">
+    <div class="row">  
+      
+      <div class="about-col-1">
+        <img src="images/user.jpg" alt="User" />
+      </div>
+      
+      <div class="about-col-2">
+        <h1 class="sub-title">About Me</h1>
+        <p>
+           I'm a dedicated and curious individual with a passion for learning and growing. As a student, I enjoy exploring new ideas, solving problems, and taking on challenges that help me improve both academically and personally. I'm also interested in technology and innovation, and I always try to stay updated with the latest trends. Friendly, hardworking, and goal-oriented, I believe in continuous improvement and making a positive impact wherever I go.
+        </p>
+        
+        <!-- Tabs -->
+        <div class="tab-titles">
+          <p class="tab-links active-link" onclick="opentab('Skills')">Skills</p>
+          <p class="tab-links" onclick="opentab('Experience')">Experience</p>
+          <p class="tab-links" onclick="opentab('Education')">Education</p>
+        </div>
+
+        <div class="tab-contents active-tab" id="Skills">
+          <ul>
+            <li><span>HTML, CSS, JS</span><br> Designing web/app interfaces</li>
+            <li><span>Python Django</span><br> Backend development</li>
+            <li><span>MySQL</span><br> Database management</li>
+          </ul>
+        </div>
+
+        <div class="tab-contents" id="Experience">
+          <ul>
+            <li><span>AWS</span><br>Cloud-based intern with Spotknack</li>
+            <li><span>Full Stack</span><br>Ongoing intern with Pinesphere</li>
+          </ul>
+        </div>
+
+        <div class="tab-contents" id="Education">
+          <ul>
+            <li><span>2020-2021</span><br>10th, Sri Ambal Vidyalaya</li>
+            <li><span>2022-2023</span><br>12th, Sri Ambal Vidyalaya</li>
+            <li><span>2023-2027</span><br>UG (Ongoing), KPRIET</li>
+          </ul>
+        </div>
+      </div> <!-- about-col-2 -->
+
+    </div> <!-- row -->
+  </div> <!-- container -->
+</div>
+
+  <script>
+    var tablinks = document.getElementsByClassName("tab-links");
+    var tabcontents = document.getElementsByClassName("tab-contents");
+
+    function opentab(tabname) {
+      for (let tablink of tablinks) {
+        tablink.classList.remove("active-link");
+      }
+      for (let tabcontent of tabcontents) {
+        tabcontent.classList.remove("active-tab");
+      }
+      event.currentTarget.classList.add("active-link");
+      document.getElementById(tabname).classList.add("active-tab");
+    }
+  </script>
+  <footer style="text-align:center; padding:14px; background:#f8f9fa; color:#555; font-size:14px; border-top:1px solid #ddd;">
+  &copy; 2025 Gopalakrishnan.All rights reserved.
+</footer>
+
+</body>
+</html>
